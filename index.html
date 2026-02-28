@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funny Highlight</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      text-align: center;
+      padding: 50px 20px;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      font-size: 3em;
+      font-weight: bold;
+      background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: bounce 1s infinite alternate;
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-15px); }
+    }
+
+    .funny-note {
+      font-size: 1.2em;
+      color: #444;
+      margin-top: 20px;
+    }
+
+    /* Mobile-friendly adjustments */
+    @media (max-width: 600px) {
+      h1 { font-size: 2em; }
+      .highlight { font-size: 2em; }
+      .funny-note { font-size: 1em; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to the Funny Page!</h1>
+  <div class="highlight">bokachoda</div>
+  <p class="funny-note">😂 This word is shining brighter than a rainbow!</p>
+</body>
+</html>
